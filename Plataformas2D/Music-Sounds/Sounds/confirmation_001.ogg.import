@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/confirmation_001.ogg-826920a433f46f9bcb50bff9968b3015.oggstr"
+
+[deps]
+
+source_file="res://Music-Sounds/Sounds/confirmation_001.ogg"
+dest_files=[ "res://.import/confirmation_001.ogg-826920a433f46f9bcb50bff9968b3015.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

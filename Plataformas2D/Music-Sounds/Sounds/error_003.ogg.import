@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/error_003.ogg-9c84c0811b1dc9f78d55f80462b57755.oggstr"
+
+[deps]
+
+source_file="res://Music-Sounds/Sounds/error_003.ogg"
+dest_files=[ "res://.import/error_003.ogg-9c84c0811b1dc9f78d55f80462b57755.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

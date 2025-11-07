@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/drop_002.ogg-81503bbd61df51c6ec1fb8e4efb9fe13.oggstr"
+
+[deps]
+
+source_file="res://Music-Sounds/Sounds/drop_002.ogg"
+dest_files=[ "res://.import/drop_002.ogg-81503bbd61df51c6ec1fb8e4efb9fe13.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

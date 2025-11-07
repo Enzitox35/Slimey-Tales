@@ -1,0 +1,76 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Scripts/Menu.gd" type="Script" id=1]
+[ext_resource path="res://slime2.png" type="Texture" id=2]
+[ext_resource path="res://Rocky Roads/Deco/water_a_8frames.png" type="Texture" id=3]
+[ext_resource path="res://Music-Sounds/Music/POL-test-your-skills-short.wav" type="AudioStream" id=4]
+
+[sub_resource type="StyleBoxFlat" id=1]
+
+[sub_resource type="StyleBoxFlat" id=2]
+
+[sub_resource type="StreamTexture" id=3]
+flags = 4
+
+[node name="Menu" type="Control"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -512.0
+margin_top = -300.0
+margin_right = 512.0
+margin_bottom = 300.0
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -125.0
+margin_right = 100.0
+margin_bottom = 125.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="StartGameButton" type="Button" parent="VBoxContainer"]
+margin_right = 200.0
+margin_bottom = 20.0
+custom_styles/focus = SubResource( 1 )
+text = "Iniciar juego"
+
+[node name="QuitGameButton" type="Button" parent="VBoxContainer"]
+margin_top = 24.0
+margin_right = 200.0
+margin_bottom = 44.0
+custom_styles/focus = SubResource( 2 )
+text = "Salir"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="WaterA8Frames" type="Sprite" parent="."]
+position = Vector2( 500, 20.5004 )
+scale = Vector2( 6.3125, 42.5938 )
+z_index = -1
+texture = ExtResource( 3 )
+
+[node name="Slime2" type="Sprite" parent="."]
+position = Vector2( 800, 387 )
+scale = Vector2( 0.11125, 0.126306 )
+texture = ExtResource( 2 )
+normal_map = SubResource( 3 )
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 4 )
+volume_db = -9.479
+autoplay = true
+
+[connection signal="pressed" from="VBoxContainer/StartGameButton" to="." method="_on_StartGameButton_pressed"]
+[connection signal="pressed" from="VBoxContainer/QuitGameButton" to="." method="_on_QuitGameButton_pressed"]

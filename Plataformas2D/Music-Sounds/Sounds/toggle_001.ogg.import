@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/toggle_001.ogg-64e002db647137401a731ec86f54ea0e.oggstr"
+
+[deps]
+
+source_file="res://Music-Sounds/Sounds/toggle_001.ogg"
+dest_files=[ "res://.import/toggle_001.ogg-64e002db647137401a731ec86f54ea0e.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
